@@ -4,24 +4,38 @@
 
 # Amienigma · The Original Enigma Studios
 
-**Ask anything. Paint stills. Film short clips.**
+**Dark electronic music, internet-culture videos, and browser AI/music tools from Dallas, TX. Roots in Florida / Mérida.**
+
+Dallas, TX. Roots in Florida / Mérida.
 
 Information is the mission. Curiosity is the vehicle. Exploration never ends.
-
-Dallas, TX | São Paulo
 
 </div>
 
 ---
 
-## The Apps
+## Start here · 3 flagship doors
 
-| App | What it is |
-|-----|------------|
-| **[Amienigma AI](https://amienigma-llm.vercel.app)** ([repo](https://github.com/Amienigma/amienigma-llm)) | One studio for AI: chat, stills, short clips, Discover, the [Attachment Translator](https://amienigma-llm.vercel.app/translator), and the [PINKROOT](https://amienigma-llm.vercel.app/pinkroot) LLM command center, connected to multiple LLMs through one server |
-| **[NOCTURNE × 808 PIT](https://amienigma.github.io/nocturne/)** ([repo](https://github.com/Amienigma/nocturne)) | Browser beat-making studio: Atlanta 808 subs, Memphis chords, synth keyboard, trap drum pad, and a 12-track step sequencer, all synthesized with Web Audio |
+| Door | Where it leads |
+|------|----------------|
+| 🎧 **Listen: [Aliicide](https://aliicide.art)** | Dark electronic music and the Pink Bunny audio-visual series. Full releases and lore live on [aliicide.art](https://aliicide.art). |
+| 🎹 **Play: [NOCTURNE × 808 PIT](https://amienigma.github.io/nocturne/)** ([repo](https://github.com/Amienigma/nocturne)) | Browser beat-making studio: Atlanta 808 subs, Memphis chords, synth keyboard, trap drum pad, and a 12-track step sequencer, all synthesized with Web Audio. |
+| 🛠️ **Build: [Amienigma AI](https://amienigma-llm.vercel.app)** ([repo](https://github.com/Amienigma/amienigma-llm)) | One studio for AI: chat, stills, short clips, Discover, the [Attachment Translator](https://amienigma-llm.vercel.app/translator), and the [PINKROOT](https://amienigma-llm.vercel.app/pinkroot) LLM command center, connected to multiple LLMs through one server. |
 
-**Websites:** [Amienigma AI](https://amienigma-llm.vercel.app) · [NOCTURNE × 808 PIT](https://amienigma.github.io/nocturne/) · [Studio blog](https://amienigma.art.blog/)
+---
+
+## Satellites
+
+| Satellite | What it is |
+|-----------|------------|
+| **[Amienigma Hub](https://amienigma.com)** ([repo](https://github.com/Amienigma/amienigma-hub)) | The studio hub: projects, archive, forums, polls, and downloads. |
+| **[108 LOCK](https://108-lock.vercel.app)** ([repo](https://github.com/Amienigma/108-lock)) | Teal weather, magenta pulse, one true object from the day. |
+| **[SkinLab](https://amienigma-ui-skinlab.vercel.app)** ([repo](https://github.com/Amienigma/amienigma-ui-skinlab)) | Harmony / One UI / iOS phone skin studio. |
+| **[Spec Ledger](https://ui-demo-interactive.vercel.app)** ([repo](https://github.com/Amienigma/UI-Demo-interactive)) | Interactive phone comparison demo. |
+| **[Archive of Rooms](https://archive-of-rooms.vercel.app)** ([repo](https://github.com/Amienigma/archive-of-rooms)) | A room-by-room archive. |
+| **[Atlas of Rooms](https://atlas-of-rooms-the-original-enigma-studios.vercel.app)** ([repo](https://github.com/Amienigma/atlas-of-rooms)) | Searchable plain-language reference of mental health conditions with ICD-10 codes. |
+| **[Vault DB](https://vault-db-the-original-enigma-studios.vercel.app)** ([repo](https://github.com/Amienigma/vault-db)) | Drop CSV/JSON files, parse, validate, store, and query. |
+| **[Studio blog](https://amienigma.art.blog/)** | Art, photography, music catalogue, and the Amienigma Nativerse. |
 
 ---
 
@@ -41,4 +55,5 @@ Art survives where systems decay. This is not a portfolio. This is a corridor.
 
 Amienigma Studios / The Original Enigma Studios  
 GitHub: [Amienigma](https://github.com/Amienigma)  
+Hub: [amienigma.com](https://amienigma.com)  
 Blog: [amienigma.art.blog](https://amienigma.art.blog/)
