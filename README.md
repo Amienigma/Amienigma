@@ -4,9 +4,9 @@
 
 # Amienigma · The Original Enigma Studios
 
-**Dark electronic music, internet-culture videos, and browser AI/music tools from Dallas, TX. Roots in Florida / Mérida.**
+**Dark electronic music, internet-culture videos, and browser AI/music tools from Dallas, TX. Roots in Florida.**
 
-Dallas, TX. Roots in Florida / Mérida.
+Dallas, TX. Roots in Florida.
 
 Information is the mission. Curiosity is the vehicle. Exploration never ends.
 
